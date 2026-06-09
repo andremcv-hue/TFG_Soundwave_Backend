@@ -1,0 +1,17 @@
+com\soundwave\model\User$UserBuilder.class
+com\soundwave\DataInitializer.class
+com\soundwave\model\Song$SongBuilder.class
+com\soundwave\model\Song.class
+com\soundwave\model\Playlist.class
+com\soundwave\repository\PlaylistRepository.class
+com\soundwave\security\JwtFilter.class
+com\soundwave\model\Playlist$PlaylistBuilder.class
+com\soundwave\model\User.class
+com\soundwave\security\JwtService.class
+com\soundwave\repository\SongRepository.class
+com\soundwave\SoundWaveApplication.class
+com\soundwave\controller\PlaylistController.class
+com\soundwave\controller\AuthController.class
+com\soundwave\repository\UserRepository.class
+com\soundwave\security\SecurityConfig.class
+com\soundwave\controller\SongController.class
